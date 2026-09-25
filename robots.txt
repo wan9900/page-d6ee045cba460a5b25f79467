@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.longanjob.cn/sitemap.xml
